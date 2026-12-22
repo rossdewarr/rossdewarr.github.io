@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ross Dewar, aerospace engineering student</title>
+<meta name="description" content="Ross Dewar is a master’s year aerospace engineering student at the University of Bristol, with experience in space systems, UAVs and imaging.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand-row">
+    <div><a class="link" href="https://www.linkedin.com/in/rosscdewar/">LinkedIn</a></div>
+    <a class="brand" href="#" aria-label="Ross Dewar, home">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M0 6h15v15h15v15H0z"/><path class="piece" d="M21 0h15v15H21z"/></svg>
+      Ross Dewar
+    </a>
+    <div><a class="link" href="mailto:rossdewar2005@gmail.com">Email</a></div>
+  </div>
+  <nav class="nav" aria-label="Main">
+    <ul>
+      <li><a class="link" href="#work">Work</a></li>
+      <li><a class="link" href="#experience">Experience</a></li>
+      <li><a class="link" href="#contact">Contact</a></li>
+      <li><a class="link" href="Ross-Dewar-CV.pdf" download>CV</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <picture>
+      <source media="(max-width:860px)" srcset="assets/hero-phone.webp">
+      <img src="assets/hero.webp" width="2880" height="1560" fetchpriority="high" alt="Illustration of the Flockstar-0 satellite pulled apart: base panel, propellant tank and thrusters, ten red pharmaceutical payloads around the reaction wheels, gold-insulated body with solar wings, fourteen yellow Space Forge payloads and the top panel.">
+    </picture>
+    <div class="panel">
+      <h1 id="title"><span><b>Hi, I’m</b> <b>Ross.</b></span> <span><b>I make</b> <b>the parts</b></span> <span><b>work</b> <b>together.</b></span></h1>
+      <div class="say">
+        <p class="lead">Master’s year aerospace engineering student, with experience in space systems, UAVs and imaging.</p>
+        <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn line" href="Ross-Dewar-CV.pdf" download>Download CV</a></div>
+        <p class="trust">University of Bristol. On track for a&nbsp;First, graduating in 2027.</p>
+      </div>
+    </div>
+  </section>
+  <section class="work" id="work" aria-labelledby="work-title">
+    <h2 id="work-title">Four systems I’ve worked on</h2>
+    <div class="cols">
+      <div>
+      <article id="satellite">
+        <img src="assets/satellite.webp" width="1400" height="1900" loading="lazy" alt="Illustration of the Flockstar-0 satellite in orbit: a gold-insulated box with two three-panel solar wings and a ring of payloads on top.">
+        <div class="cap">
+          <h3>Flockstar-0: one satellite, 24 payloads</h3>
+          <p class="role">Systems engineer and mission analyst, 2026</p>
+          <p>In a simulated industry design sprint led by Space Forge, eight of us designed a 284 kg satellite that fits 24 payloads into one SpaceX rideshare slot. I designed the command and data handling, and ran the orbit, ground station, radiation and thermal analysis.</p>
+          <p class="tools">Ansys STK, SPENVIS, Python</p>
+        </div>
+      </article>
+      <article id="search">
+        <img src="assets/search.webp" width="1400" height="1400" loading="lazy" alt="Illustration of a circular probability map, red where a lost person is most likely to be, with a drone’s winding search path drawn over it.">
+        <div class="cap">
+          <h3>Finding a lost person on one battery</h3>
+          <p class="role">Research project, Bristol Flight Lab, 2026</p>
+          <p>A search drone can only fly so far, so its path matters. I built a planner that tries many routes and refines the best one. Over a 60 km flight it covered 22% more of the probability map than the standard greedy method.</p>
+          <p>I co-authored a paper on the work and presented it at the European Drone Symposium in Denmark, June 2026.</p>
+          <p class="tools">Python, reactive GRASP, SAREnv</p>
+          <p><a href="https://github.com/rossdewarr/SAREnv-GRASP">Code on GitHub</a></p>
+        </div>
+      </article>
+      </div>
+      <div>
+      <article id="survey">
+        <img src="assets/survey.webp" width="1400" height="1586" loading="lazy" alt="Illustration of a drone over a rocky, grassy cliff on Lundy Island. The drone’s camera is aimed at one large gap in the 3D model, marked in red on the cliff face.">
+        <div class="cap">
+          <h3>Real-time hole detection for drone mapping</h3>
+          <p class="role">MEng research project, in progress</p>
+          <p>Gaps in a drone’s 3D map often only show up hours later, back in the office. I’m building a system that finds them during the flight, so the pilot can re-fly them straight away.</p>
+          <p>On a 593-image survey of Lundy Island, an NVIDIA Jetson builds a 1.3-million-point model in about 11 minutes. Next I’m working on gaps on steep slopes and in vegetation, then live flights.</p>
+          <p class="tools">Python, CUDA (CuPy), OpenCV, Open3D, Jetson Orin</p>
+        </div>
+      </article>
+      <article id="tunnel">
+        <img src="assets/tunnel.webp" width="1400" height="1400" loading="lazy" alt="Illustration of the AVDASI 2 aircraft in the wind tunnel: a purple pod hung under a black carbon boom from a red support, with a purple tail and smoke flowing past.">
+        <div class="cap">
+          <h3>AVDASI 2: testing and integration</h3>
+          <p class="role">Avionics integration and wind tunnel test lead, 2024 to 2025</p>
+          <p>Sixty students designed, built and tested a UAV with a 2.5 metre wingspan. I worked on the avionics, including a Python interface for commands and telemetry and a system that senses control surface deflection. I then ran the wind tunnel test plan across all the teams.</p>
+          <p class="tools">Cube Orange, ArduPilot, pymavlink, Python</p>
+          <div class="film" id="film"><button class="btn line" type="button">Watch the wind tunnel film</button><p>Plays here from LinkedIn, which may set cookies.</p></div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="names" id="experience" aria-labelledby="names-title">
+    <h2 id="names-title">Worked and studied with</h2>
+    <ul><li>University of Bristol</li><li>Bristol Flight Lab</li><li>Living Optics</li></ul>
+    <h2>Presented at</h2>
+    <ul><li>European Drone Symposium</li></ul>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Got a system to bring together?</h2>
+    <p class="intro">I’m looking for engineering roles from summer 2027.</p>
+    <ul class="cells">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3zM3 6l9 7 9-7"/></svg><h3>Email</h3><p><a href="mailto:rossdewar2005@gmail.com">rossdewar2005@gmail.com</a></p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 10.5V16M8 7.5v.5M12 16v-5.5M12 13c0-3 4-3 4 0v3"/></svg><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/rosscdewar/">linkedin.com/in/rosscdewar</a></p></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="groups">
+    <div><h2>Work</h2><ul><li><a href="#satellite">Satellite design</a></li><li><a href="#survey">Drone mapping</a></li><li><a href="#tunnel">Aircraft testing</a></li><li><a href="#search">Search and rescue</a></li></ul></div>
+    <div><h2>Page</h2><ul><li><a href="#main">Top</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="mailto:rossdewar2005@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/rosscdewar/">LinkedIn</a></li><li><a href="Ross-Dewar-CV.pdf" download>CV</a></li></ul></div>
+  </div>
+  <p class="giant" aria-hidden="true">Ross Dewar</p>
+  <div class="end"><p>© 2026 Ross Dewar</p><p>Pictures are drawn in code from 3D models. They follow each project’s drawings, data or film, simplified.</p><ul><li><a href="https://www.linkedin.com/in/rosscdewar/">LinkedIn</a></li><li><a href="mailto:rossdewar2005@gmail.com">Email</a></li></ul></div>
+</footer>
+<script>
+{
+  // The film loads only when asked for, so LinkedIn sets nothing before then.
+  const film=document.getElementById('film');
+  film.querySelector('button').addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7303738105344262144?compact=1';f.title='Film of the AVDASI 2 wind tunnel test, on LinkedIn';f.allowFullscreen=true;film.replaceChildren(f);f.focus()});
+}
+</script>
+</body>
+</html>
